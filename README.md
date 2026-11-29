@@ -10,12 +10,11 @@ Tenho 19 anos, com formação em andamento em Engenharia de Computação e conhe
       src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"
     />
   </a>
-  <a href="https://instagram.com/zniisu" target="_blank">
+  <a href="https://suzaneluzz.github.io/portfolio/" target="_blank">
     <img 
-      alt="Instagram"
-      title="Meu Instagram"
-      src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white"
-    />
+      alt="Portfólio"
+      title="Meu Portfólio"
+      src="<img width="146" height="42" alt="image" src="https://github.com/user-attachments/assets/778781f5-b0e0-47a9-ae3e-9651baef2eb1" />"
   </a>
 </p>
 
