@@ -14,8 +14,8 @@ Tenho 19 anos, com formação em andamento em Engenharia de Computação e conhe
     <img 
       alt="Portfólio"
       title="Meu Portfólio"
-      src="<img width="146" height="42" alt="image" src="https://github.com/user-attachments/assets/778781f5-b0e0-47a9-ae3e-9651baef2eb1" />"
-  </a>
+      <img src="https://img.shields.io/badge/PORTFOLIO-E4405F?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjIiIHk9IjciIHdpZHRoPSIyMCIgaGVpZ2h0PSIxNCIgcng9IjIiLz48cGF0aCBkPSJNMTYgMjFWNWEyIDIgMCAwIDAtMi0yaC00YTIgMiAwIDAgMC0yIDJ2MTYiLz48L3N2Zz4=" alt="Portfolio">
+</a>
 </p>
 
 ---
