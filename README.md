@@ -46,13 +46,13 @@ Tenho 20 anos, com formação em andamento em Engenharia de Computação e conhe
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
 />
-<img 
+<img
  align="left"
- alt="SQLite"
- title="SQLite"
+ alt="SQL"
+ title="SQL"
  width="40px"
  style="padding-right: 10px;"
- src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg"
 />
 <br/>
 <br/>
