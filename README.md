@@ -1,6 +1,6 @@
 # 💻 Suzane Luz
 
-Tenho 19 anos, com formação em andamento em Engenharia de Computação e conhecimentos em Manutenção de Microcomputadores pelo Senac e Mecânico de Manutenção Industrial pelo Senai. Sou apaixonada por tecnologia e estou cada vez mais buscando aperfeiçoar meus conhecimentos.
+Tenho 20 anos, com formação em andamento em Engenharia de Computação e conhecimentos em Manutenção de Microcomputadores pelo Senac e Mecânico de Manutenção Industrial pelo Senai. Sou apaixonada por tecnologia e estou cada vez mais buscando aperfeiçoar meus conhecimentos.
 
 <p align="left">
   <a href="https://www.linkedin.com/in/suzaneazevedoluz" target="_blank">
@@ -46,6 +46,13 @@ Tenho 19 anos, com formação em andamento em Engenharia de Computação e conhe
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
 />
-
+<img 
+ align="left"
+ alt="SQLite"
+ title="SQLite"
+ width="40px"
+ style="padding-right: 10px;"
+ src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg"
+/>
 <br/>
 <br/>
